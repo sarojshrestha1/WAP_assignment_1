@@ -4,28 +4,146 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Student Profile</title>
+    
+    
+  </head>
+  <body>
+    <section id="top"></section>
+
+    <header>
     <h1>Saroj Shrestha</h1>
     <p>Computer Engineering student who loves building things for web</p>
-
     <nav>
       <a href="#About">About |</a>
       <a href="#Education">Education |</a>
       <a href="#Interests">Interests |</a>
       <a href="#Contact">Contact </a>
     </nav>
-  </head>
-  <body>
+    </header>
+
+    <main>
     <section id="About Me">
       <h2>About Me</h2>
       <img src="" alt="" />
       <p>
         I am a third-year computer engineering student. I enjoy solving problems
         with code and I am learning web development this semester. In my free
-        time I like music and football
+        time I like music, reading mangas etc
       </p>
     </section>
-    <section id="Education"></section>
-    <section id="Interests"></section>
-    <section id="Contact"></section>
+
+    <section id="Education">
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Instution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor</td>
+            <td>Advance collage</td>
+            <td>2081 - present</td>
+          </tr>
+          <tr>
+            <td>+2 science</th>
+            <td>ganodaya school</td>
+            <td>2078-2080</td>
+          </tr>
+          <tr>
+            <td>SEE</td>
+            <td>Gyanmarga</td>
+            <td>2078</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="Interests">
+      <h3>My Hobbies</h3>
+      <ul>
+        <li>Listening music</li>
+        <li>Reading Manga, Manhwa, etc.</li>
+        <li>Coding </li>
+      </ul>
+
+      <h3>My Goal this semester</h3>
+      <ol>
+        <li>Building my own portfolio</li>
+        <li>Learn python, html, css, javascript</li>
+      </ol>
+    </section>
+
+    <section id="Contact">
+      <h2>Contact Me</h2>
+
+      <form action="#" method="post">
+      <label for="Name">Full name:</label>
+      <input type="text" id="Name">
+
+      <br>
+      <label for="Email">Email:</label>
+      <input type="email" id="Email">
+
+      <br>
+      <label for="phone">Phone (10 digit)</label>
+      <input type="number" id="phone">
+
+      <br>
+      <fieldset>
+        <legend>Gender</legend>
+
+        <input type="radio" name="gender" value="male" id="male">
+        <label for="male">male</label>
+
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+
+        <input type="radio" name="gender" value="other" id="other">
+        <label for="other">other</label>
+
+      </fieldset>
+      <br>
+
+      <label for="program">Program:</label>
+      <select name="program" id="program">
+        <option value="0" selected disabled hidden>--Select--</option>
+        <option value="1">BCT</option>
+        <option value="2">BCE</option>
+        <option value="3">BEI</option>
+      </select>
+      <br>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <input type="checkbox" name="web" id="1">
+        <label for="1">Web development</label>
+
+        <input type="checkbox" name="frontend" id="2">
+        <label for="2">Fontend</label>
+
+        <input type="checkbox" name="backend" id="3">
+        <label for="3">Backend</label>
+      </fieldset>
+
+      <label for="message">Message</label>
+      <textarea name="message" id="message" rows="5"></textarea>
+
+      <br>
+      <button type="submit">Send</button>
+
+      </form>
+    </section>
+
+    
+    </main>
+
+    <footer>
+      <p>@copy; Saroj Shrestha |  <a href="#top">Back to top</a></p>
+      
+    </footer>
   </body>
 </html>
