@@ -49,7 +49,7 @@
             <td>2081 - present</td>
           </tr>
           <tr>
-            <td>+2 science</th>
+            <td>+2 science</td>
             <td>ganodaya school</td>
             <td>2078-2080</td>
           </tr>
@@ -63,6 +63,7 @@
     </section>
 
     <section id="Interests">
+      <h2>Interests</h2>
       <h3>My Hobbies</h3>
       <ul>
         <li>Listening music</li>
@@ -82,15 +83,15 @@
 
       <form action="#" method="post">
       <label for="Name">Full name:</label>
-      <input type="text" id="Name">
+      <input type="text" name="name" id="Name" required>
 
       <br>
       <label for="Email">Email:</label>
-      <input type="email" id="Email">
+      <input type="email" name="email" id="Email" required>
 
       <br>
       <label for="phone">Phone (10 digit)</label>
-      <input type="number" id="phone">
+      <input type="tel" name="phone" id="phone" pattern="[0-9]{10}" required>
 
       <br>
       <fieldset>
@@ -109,7 +110,7 @@
       <br>
 
       <label for="program">Program:</label>
-      <select name="program" id="program">
+      <select name="program" id="program" required>
         <option value="0" selected disabled hidden>--Select--</option>
         <option value="1">BCT</option>
         <option value="2">BCE</option>
@@ -142,7 +143,7 @@
     </main>
 
     <footer>
-      <p>@copy; Saroj Shrestha |  <a href="#top">Back to top</a></p>
+      <p>&copy; Saroj Shrestha |  <a href="#top">Back to top</a></p>
       
     </footer>
   </body>
